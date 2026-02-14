@@ -1,0 +1,45 @@
+.navbar {
+  background-color: #1e94d2;
+  padding: 10px 0;
+}
+
+.navbar-toggle {
+  color: white;
+}
+
+.navbar-menu {
+  background-color: #3a3633;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 210px;
+  margin: 0;
+  padding: 0;
+  z-index: 9998;
+
+  list-style: none;
+}
+
+.navbar-usuario {
+  padding: 15px;
+  border-bottom: 1px solid #555151;
+  margin-bottom: 15px;
+
+  color: #ffffff;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.navbar-menuitem {
+  padding: 15px;
+}
+
+.navbar-menuitem a {
+  color: #c0bbb7;
+  text-decoration: none;
+}
+
+.navbar-menuitem a:hover {
+  color: #ffffff;
+}

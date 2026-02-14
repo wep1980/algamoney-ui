@@ -1,0 +1,41 @@
+:host ::ng-deep .grid {
+	row-gap: 2rem;
+}
+
+:host ::ng-deep .grid > [class*='col-'] {
+	margin-bottom: 1rem;
+}
+
+.campo-principal {
+	margin-bottom: 0.75rem;
+}
+
+:host ::ng-deep .p-fluid label {
+	display: block;
+	margin-bottom: 0.2rem;
+}
+
+:host ::ng-deep .p-selectbutton .p-button {
+	margin-right: 0.5rem;
+}
+
+:host ::ng-deep .p-selectbutton .p-button:last-child {
+	margin-right: 0;
+}
+
+.acoes > * {
+	margin-right: 0.75rem;
+}
+
+.acoes > *:last-child {
+	margin-right: 0;
+}
+
+.categoria-pessoa-row {
+	display: flex;
+	gap: 2rem;
+}
+
+.categoria-pessoa-item {
+	flex: 1;
+}
